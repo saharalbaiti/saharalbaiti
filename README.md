@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm [Sahar Albaiti]
 
-<!--
-**saharalbaiti/saharalbaiti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a recent high school graduate interested in UI design,
+sustainability, and technology. This profile documents school
+group projects and the contributions I made to them.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [RoboClean](PASTE-ROBoclean-REPOSITORY-LINK-HERE) — public-space cleaning robot and app concept.
+- [RenewIt](PASTE-RENEWIT-REPOSITORY-LINK-HERE) — sustainability app project focused on electronic waste.
+- [UAE Family Heritage Digital Archivist](PASTE-HERITAGE-REPOSITORY-LINK-HERE) — group app project about preserving family heritage.
+
+These were group projects. Each project page explains my individual contributions.
