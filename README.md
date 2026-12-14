@@ -1,4 +1,4 @@
-# Hi, I'm [Sahar Albaiti]
+# Hi, I'm Sahar Albaiti
 
 I’m a recent high school graduate interested in UI design,
 sustainability, and technology. This profile documents school
