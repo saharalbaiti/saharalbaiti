@@ -6,8 +6,8 @@ group projects and the contributions I made to them.
 
 ## Projects
 
-- [RoboClean](PASTE-ROBoclean-REPOSITORY-LINK-HERE) — public-space cleaning robot and app concept.
-- [RenewIt](PASTE-RENEWIT-REPOSITORY-LINK-HERE) — sustainability app project focused on electronic waste.
+- [RoboClean](https://github.com/saharalbaiti/Roboclean) — public-space cleaning robot and app concept.
+- [RenewIt](https://github.com/saharalbaiti/Renewit) — sustainability app project focused on electronic waste.
 - [UAE Family Heritage Digital Archivist](https://github.com/saharalbaiti/UAE-family-heritage-archivist) — group app project about preserving family heritage.
 
 These were group projects. Each project page explains my individual contributions.
